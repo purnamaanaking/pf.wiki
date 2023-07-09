@@ -44,8 +44,6 @@ Studi kasus yang diberikan adalah membuat atau meng-cloning website bootstrap me
 
 * Praktekkan kode HTML di bawah ini pada file `index.html` yang telah dibuat. Letakkan di dalam block tag `<body>`.
 
-
-
 ```html
 <!-- Navbar -->
 <nav class="navbar fixed-top navbar-expand-lg bg-purple" data-bs-theme="dark">
