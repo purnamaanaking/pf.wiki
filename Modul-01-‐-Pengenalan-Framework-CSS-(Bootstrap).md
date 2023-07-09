@@ -9,13 +9,13 @@ Studi kasus yang diberikan adalah membuat atau meng-cloning website bootstrap me
 * Download Visual Studio Code pada link berikut: https://code.visualstudio.com/download
 * Jalankan Visual Studio Code
 
-<img width="503" alt="Screen Shot 2023-07-09 at 16 49 15" src="https://github.com/purnamaanaking/pf/assets/1115211/d9a767b6-b7d9-414f-b3f0-0a4fcdcc524f">
+  <img width="503" alt="Screen Shot 2023-07-09 at 16 49 15" src="https://github.com/purnamaanaking/pf/assets/1115211/d9a767b6-b7d9-414f-b3f0-0a4fcdcc524f">
 
 ## Struktur Direktori
 
 * Buat struktur direktori project sesuai dengan gambar di bawah ini.
 
-* <img width="151" alt="Screen Shot 2023-07-09 at 16 50 01" src="https://github.com/purnamaanaking/pf/assets/1115211/a6fdc0e3-c62d-4964-a81b-97d0956f8984">
+  <img width="151" alt="Screen Shot 2023-07-09 at 16 50 01" src="https://github.com/purnamaanaking/pf/assets/1115211/a6fdc0e3-c62d-4964-a81b-97d0956f8984">
 
 ## Struktur Dasar HTML dengan Bootstrap via CDN
 
@@ -155,28 +155,199 @@ Studi kasus yang diberikan adalah membuat atau meng-cloning website bootstrap me
 
 * Praktekkan kode HTML di bawah ini pada file `index.html` yang telah dibuat. Letakkan di dalam block tag `<body>`.
 
+```html
+<!-- Main -->
+<div class="bg-light mt-5" id="main">
+    <!-- Container -->
+    <div class="container py-5 px-4">
+        <div class="row">
+            <div class="col-md-5 order-md-2">
+                <img class="img-fluid" src="assets/images/main.svg" alt="main logo">
+            </div>
+            <div class="col-md-7 order-md-1">
+                <h1 class="mt-4 display-3">Build fast, responsive sites with Bootstrap</h1>
+                <p class="fs-5 mt-3">Quickly design and customize responsive mobile-first sites with Bootstrap, the world's most popular front-end open source toolkit, featuring Sass variables and mixins, responsive grid system, extensive prebuilt components, and powerful JavaScript plugins.</p>
+                <div class="row">
+                    <div class="d-flex flex-column flex-md-row">
+                        <button type="button" class="btn bg-purple text-white btn-lg mb-3 me-md-3 px-4 py-3">Get Started</button>
+                        <button type="button" class="btn btn-outline-dark btn-lg mb-3 px-4 py-3">Download</button>
+                    </div>
+                </div>
+                <div class="text-muted">
+                    Currently <strong>v5.3.0-alpha2.</strong> · <a href="#">v4.6.x docs</a> · <a href="#">All releases</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+```
+
 ## Bootstrap Icons Section
 
 * Praktekkan kode HTML di bawah ini pada file `index.html` yang telah dibuat. Letakkan di dalam block tag `<body>`.
+
+```html
+<!-- Bootstrap Icons -->
+<div id="bs-icons">
+    <!-- Container -->
+    <div class="container py-5 px-4">
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="mb-3">
+                    <i class="bi bi-subtract fs-2 bg-warning py-2 px-3 rounded-3 text-white"></i>
+                </div>
+                <h2 class="display-5 mb-3">Personalize it with <br/>Bootstrap Icons</h2>
+                <p class="fs-5"><a href="#">Bootstrap Icons</a> is an open source SVG icon library featuring over 1,800 glyphs, with more added every release. They're designed to work in any project, whether you use Bootstrap itself or not. Use them as SVGs or icon fonts--both options give you vector scaling and easy customization via CSS.</p>
+                <a class="icon-link icon-link-hover lead fw-semibold mb-5" href="#">
+                    Get Bootstrap Icons
+                    <i class="bi bi-arrow-right mb-2"></i>
+                </a>
+            </div>
+            <div class="col-lg-6">
+                <img class="img-fluid" src="assets/images/bs-icons.png" alt="Bootstrap Icons">
+            </div>
+        </div>
+    </div>
+</div>
+```
 
 ## Bootstrap Themes Section
 
 * Praktekkan kode HTML di bawah ini pada file `index.html` yang telah dibuat. Letakkan di dalam block tag `<body>`.
 
+```html
+<!-- Bootstrap Official Themes -->
+<div id="bs-themes">
+    <!-- Container -->
+    <div class="container py-5 px-4">
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="mb-3 mt-5">
+                    <i class="bi bi-droplet-fill fs-2 bg-info py-2 px-3 rounded-3 text-white"></i>
+                </div>
+                <h2 class="display-5">Make it yours with official Bootstrap Themes</h2>
+                <p class="fs-5">Take Bootstrap to the next level with premium themes from the <a href="#">official Bootstrap Themes marketplace</a>. Themes are built on Bootstrap as their own extended frameworks, rich with new components and plugins, documentation, and powerful build tools.</p>
+                <a class="icon-link icon-link-hover lead fw-semibold mb-5" href="#">
+                    Browse Bootstrap Themes
+                    <i class="bi bi-arrow-right mb-2"></i>
+                </a>
+            </div>
+            <div class="col-lg-6">
+                <img class="img-fluid" src="assets/images/bs-themes.png" alt="Bootstrap Themes">
+            </div>
+        </div>
+    </div>
+</div>
+```
+
 ## Footer Section
 
 * Praktekkan kode HTML di bawah ini pada file `index.html` yang telah dibuat. Letakkan di dalam block tag `<body>`.
+
+```html
+<!-- Footer -->
+<div id="footer" class="bg-light py-5">
+    <!-- Container -->
+    <div class="container py-5 px-4">
+        <div class="row">
+            <div class="col-lg-3 mb-5">
+                <a href="#" class="logo text-decoration-none">
+                    <div class="d-flex">
+                        <img class="img-fluid" src="assets/images/logo-black.svg" alt="Bootstrap Logo" style="width: 40px;">
+                        <div class="fs-5 ms-2 text-black">Bootstrap</div>
+                    </div>
+                </a>
+                <div class="mt-2 text-muted">
+                    <small>Designed and built with all the love in the world by the <a href="#" class="text-black">Bootstrap team</a> with the help of <a href="#" class="text-black">our contributors</a>.</small>
+                </div>
+                <div class="mt-2 text-muted">
+                    <small>Code licensed <a href="#" class="text-black">MIT</a>, docs <a href="#" class="text-black">CC BY 3.0</a>.</small>
+                </div>
+                <div class="mt-2 text-muted">
+                    <small>Currently v5.3.0-alpha2.</small>
+                </div>
+            </div>
+            <div class="col-6 col-lg-2 offset-lg-1 mb-5">
+                <h5>Links</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="#">Home</a></li>
+                    <li class="mb-2"><a href="#">Docs</a></li>
+                    <li class="mb-2"><a href="#">Examples</a></li>
+                    <li class="mb-2"><a href="#">Icons</a></li>
+                    <li class="mb-2"><a href="#">Themes</a></li>
+                    <li class="mb-2"><a href="#">Blog</a></li>
+                    <li class="mb-2"><a href="#">Swag Store</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-lg-2 mb-5">
+                <h5>Guides</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="#">Getting started</a></li>
+                    <li class="mb-2"><a href="#">Starter template</a></li>
+                    <li class="mb-2"><a href="#">Webpack</a></li>
+                    <li class="mb-2"><a href="#">Parcel</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-lg-2 mb-5">
+                <h5>Projects</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="#">Bootstrap 5</a></li>
+                    <li class="mb-2"><a href="#">Bootstrap 4</a></li>
+                    <li class="mb-2"><a href="#">Icons</a></li>
+                    <li class="mb-2"><a href="#">RFS</a></li>
+                    <li class="mb-2"><a href="#">npm starter</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-lg-2 mb-5">
+                <h5>Community</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="#">Issues</a></li>
+                    <li class="mb-2"><a href="#">Discussions</a></li>
+                    <li class="mb-2"><a href="#">Corporate sponsors</a></li>
+                    <li class="mb-2"><a href="#">Open Collective</a></li>
+                    <li class="mb-2"><a href="#">Slack</a></li>
+                    <li class="mb-2"><a href="#">Stack overflow</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+```
 
 ## File CSS
 
 * Praktekkan kode CSS di bawah ini pada file `style.css` yang telah dibuat.
 
+```css
+.bg-purple {
+    background-color: #7533F9 !important;
+}
+
+#main a {
+    color: gray;
+}
+
+#main a:hover {
+    color: rgb(73, 73, 73);
+}
+
+#footer a {
+    text-decoration: none;
+    color: black;
+}
+
+#footer a:hover {
+    text-decoration: underline;
+    color: var(--bs-primary) !important;
+}
+```
+
 ## Tugas
 
 1. Praktekkan seluruh poin praktikum yang ada di atas secara `INDIVIDU`.
 2. Implementasikan Bootstrap pada sebuah project web statis sederhana.
-* * Bisa berupa web personal, company profile, atau cloning website yang sudah ada sebelumnya.
-* * Minimal 1 halaman web.
-* * Dilakukan secara `INDIVIDU`.
+   - Bisa berupa web personal, company profile, atau cloning website yang sudah ada sebelumnya.
+   - Minimal 1 halaman web.
+   - Dilakukan secara `INDIVIDU`.
 3. Dokumentasikan hasil praktikum dan soal no.2 tersebut `(screenshot kode program, output pada browser, penjelasan kode program yang ditulis)` dalam bentuk Laporan Praktikum.
 4. Kumpulkan Laporan Praktikum `(.pdf)` dan file HTML yang telah dibuat di dalam praktikum + tugas praktikum (no. 2) via E-Learning dalam format `.zip` paling lambat sebelum jadwal praktikum minggu depan.
