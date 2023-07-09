@@ -9,13 +9,13 @@ Studi kasus yang diberikan adalah membuat atau meng-cloning website bootstrap me
 * Download Visual Studio Code pada link berikut: https://code.visualstudio.com/download
 * Jalankan Visual Studio Code
 
-<img width="503" alt="Screen Shot 2023-07-09 at 16 49 15" src="https://github.com/purnamaanaking/pf/assets/1115211/d9a767b6-b7d9-414f-b3f0-0a4fcdcc524f">
+* <img width="503" alt="Screen Shot 2023-07-09 at 16 49 15" src="https://github.com/purnamaanaking/pf/assets/1115211/d9a767b6-b7d9-414f-b3f0-0a4fcdcc524f">
 
 ## Struktur Direktori
 
 * Buat struktur direktori project sesuai dengan gambar di bawah ini.
 
-<img width="151" alt="Screen Shot 2023-07-09 at 16 50 01" src="https://github.com/purnamaanaking/pf/assets/1115211/a6fdc0e3-c62d-4964-a81b-97d0956f8984">
+* <img width="151" alt="Screen Shot 2023-07-09 at 16 50 01" src="https://github.com/purnamaanaking/pf/assets/1115211/a6fdc0e3-c62d-4964-a81b-97d0956f8984">
 
 ## Struktur Dasar HTML dengan Bootstrap via CDN
 
