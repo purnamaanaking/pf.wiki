@@ -7,6 +7,7 @@ Studi kasus yang diberikan adalah membuat atau meng-cloning website bootstrap me
 * Download Visual Studio Code pada link berikut: https://code.visualstudio.com/download
 * Jalankan Visual Studio Code
 
+
 ## Struktur Direktori
 
 * Buat struktur direktori project sesuai dengan gambar di bawah ini.
