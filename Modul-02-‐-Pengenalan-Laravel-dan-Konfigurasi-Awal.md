@@ -9,10 +9,29 @@ Pada praktikum kali ini kita akan fokus melakukan instalasi dan setup seluruh ke
 
 ## 2. Install dan Jalankan Visual Studio Code
 
+* Download Visual Studio Code pada link berikut: https://code.visualstudio.com/download
+* Jalankan Visual Studio Code
+* Install Laravel Extension Pack:
+
 ## 3. Install dan Jalankan Composer
+
+* Download Composer pada link berikut: https://getcomposer.org/download/ (bagian Windows Installer)
+* Jalankan installer:
+* Buka Command Prompt kemudian jalankan perintah composer untuk memastikan proses instalasi telah berhasil.
 
 ## 4. Install dan Jalankan Project Laravel (Via Composer)
 
+* Jika komputer Anda sudah terinstal PHP dan Composer, Anda dapat membuat proyek Laravel baru dengan menggunakan Composer secara langsung.
+* Setelah aplikasi dibuat, Anda dapat memulai Local Development Server Laravel menggunakan perintah serve dari Artisan CLI:
+* Hasil ketika dijalankan via browser
+
 ## 5. Install dan Jalankan Project Laravel (Via Laravel Installer)
 
+* Anda dapat menginstal Laravel Installer sebagai global Composer dependency.
+* Pastikan untuk menempatkan direktori /bin Composer di seluruh sistem di $PATH Anda agar eksekusi laravel dapat ditemukan oleh sistem Anda. Direktori ini ada di lokasi yang berbeda berdasarkan sistem operasi Anda.
+
 ## 6. Tugas
+
+1. Praktekkan seluruh poin praktikum yang ada di atas secara INDIVIDU.
+2. Dokumentasikan hasil praktikum tersebut (screenshot proses dan hasil instalasi) dalam bentuk Laporan Praktikum.
+3. Kumpulkan Laporan Praktikum yang telah dibuat di dalam praktikum via E-Learning dalam format .pdf paling lambat sebelum jadwal praktikum minggu depan.
