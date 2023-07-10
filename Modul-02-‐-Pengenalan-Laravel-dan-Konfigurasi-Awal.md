@@ -2,6 +2,11 @@ Pada praktikum kali ini kita akan fokus melakukan instalasi dan setup seluruh ke
 
 ## 1. Install dan Jalankan XAMPP
 
+* Download XAMPP pada link berikut: https://www.apachefriends.org/download.html
+* Jalankan installer:
+* Jalankan XAMPP Control Panel:
+* Jalankan PHPMyAdmin (MySQL Client) dengan mengakses URL pada browser: http://localhost/phpmyadmin
+
 ## 2. Install dan Jalankan Visual Studio Code
 
 ## 3. Install dan Jalankan Composer
