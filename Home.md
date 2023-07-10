@@ -1,6 +1,6 @@
 # Modul Bahasan
 
-Disusun Oleh: **Purnama Anaking**
+Disusun Oleh: **Purnama Anaking, S.Kom., M.Kom.**
 
 * Modul 01: Pengenalan Framework CSS
 * Modul 02: Pengenalan Laravel dan Konfigurasi Awal
