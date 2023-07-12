@@ -68,6 +68,9 @@ php artisan serve
 
 * Pastikan untuk menempatkan direktori `/bin` Composer di seluruh sistem di `$PATH` Anda agar eksekusi laravel dapat ditemukan oleh sistem Anda. Direktori ini ada di lokasi yang berbeda berdasarkan sistem operasi Anda.
 
+   <img width="629" alt="Screen Shot 2023-07-12 at 11 32 15" src="https://github.com/purnamaanaking/pf/assets/1115211/5272eb6c-a8ed-4af5-aae2-fd316effa3a2">
+
+
 ## 6. Tugas
 
 1. Praktekkan seluruh poin praktikum yang ada di atas secara `INDIVIDU`.
