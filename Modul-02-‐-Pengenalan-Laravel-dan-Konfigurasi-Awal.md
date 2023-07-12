@@ -3,15 +3,21 @@ Pada praktikum kali ini kita akan fokus melakukan instalasi dan setup seluruh ke
 ## 1. Install dan Jalankan XAMPP
 
 * Download `XAMPP` pada link berikut: https://www.apachefriends.org/download.html
-* Jalankan installer:
-* Jalankan `XAMPP Control Panel`:
+* Jalankan installer
+* Jalankan `XAMPP Control Panel`
+
+  <img width="500" alt="Screen Shot 2023-07-12 at 11 16 55" src="https://github.com/purnamaanaking/pf/assets/1115211/b9152c48-a50a-44ac-8155-f257d9bd80bd">
+
 * Jalankan `PHPMyAdmin` (MySQL Client) dengan mengakses URL pada browser: http://localhost/phpmyadmin
 
 ## 2. Install dan Jalankan Visual Studio Code
 
 * Download `Visual Studio Code` pada link berikut: https://code.visualstudio.com/download
 * Jalankan `Visual Studio Code`
-* Install `Laravel Extension Pack`:
+* Install `Laravel Extension Pack`
+
+  <img width="679" alt="Screen Shot 2023-07-12 at 11 18 30" src="https://github.com/purnamaanaking/pf/assets/1115211/bc0507e7-ae2a-4078-b0f9-63320768dd69">
+
 
 ## 3. Install dan Jalankan Composer
 
@@ -23,6 +29,13 @@ Pada praktikum kali ini kita akan fokus melakukan instalasi dan setup seluruh ke
 
 * Jika komputer Anda sudah terinstal `PHP` dan `Composer`, Anda dapat membuat proyek Laravel baru dengan menggunakan Composer secara langsung.
 * Setelah aplikasi dibuat, Anda dapat memulai `Local Development Server` Laravel menggunakan perintah `serve` dari Artisan CLI:
+
+```composer create-project laravel/laravel exampleApp```
+
+```cd exampleApp```
+
+```php artisan serve```
+
 * Hasil ketika dijalankan via browser
 
 ## 5. Install dan Jalankan Project Laravel (Via Laravel Installer)
