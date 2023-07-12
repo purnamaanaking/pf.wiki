@@ -30,17 +30,42 @@ Pada praktikum kali ini kita akan fokus melakukan instalasi dan setup seluruh ke
 * Jika komputer Anda sudah terinstal `PHP` dan `Composer`, Anda dapat membuat proyek Laravel baru dengan menggunakan Composer secara langsung.
 * Setelah aplikasi dibuat, Anda dapat memulai `Local Development Server` Laravel menggunakan perintah `serve` dari Artisan CLI:
 
-```composer create-project laravel/laravel exampleApp```
+```bash
+composer create-project laravel/laravel exampleApp
+```
 
-```cd exampleApp```
+```bash 
+cd exampleApp
+```
 
-```php artisan serve```
+```bash
+php artisan serve
+```
 
-* Hasil ketika dijalankan via browser
+* Akses web laravel dengan URL http://localhost:800/ via browser. Hasilnya adalah sebagai berikut:
+
+  <img width="682" alt="Screen Shot 2023-07-12 at 11 25 44" src="https://github.com/purnamaanaking/pf/assets/1115211/668e3712-66bf-4f89-b4ad-4725946d8b87">
 
 ## 5. Install dan Jalankan Project Laravel (Via Laravel Installer)
 
 * Anda dapat menginstal `Laravel Installer` sebagai global Composer dependency.
+
+```bash
+composer global require laravel/installer
+```
+
+```bash
+laravel new exampleApp
+```
+
+```bash
+cd exampleApp
+```
+
+```bash
+php artisan serve
+``` 
+
 * Pastikan untuk menempatkan direktori `/bin` Composer di seluruh sistem di `$PATH` Anda agar eksekusi laravel dapat ditemukan oleh sistem Anda. Direktori ini ada di lokasi yang berbeda berdasarkan sistem operasi Anda.
 
 ## 6. Tugas
