@@ -111,6 +111,27 @@ export default defineConfig({
 
 ## 3. Install Bootstrap dan Bootstrap Icons Terbaru pada Project Laravel
 
+* Jalankan perintah berikut pada project laravel anda untuk mengintal bootstrap, popper dan bootstrap icons terbaru.
+```bash
+  npm install bootstrap@5.3.0-alpha3 bootstrap-icons @popperjs/core
+```
+* Di dalam project laravel anda, buka file `resources\sass\app.scss` dan tambahkan:
+```css
+  @import "bootstrap-icons/font/bootstrap-icons.css";
+```
+* Hapus atau Comment kode import Font & import Variables pada file `resources\sass\app.scss`. Kode program akan terlihat seperti di bawah ini:
+```scss
+  // Fonts
+  // @import url("https://fonts.bunny.net/css?family=Nunito");
+
+  // Variables
+  // @import "variables";
+
+  // Bootstrap
+  @import "bootstrap/scss/bootstrap";
+  @import "bootstrap-icons/font/bootstrap-icons.css";
+```
+
 ## 4. Praktik Laravel Routing
 
 ### 4.1. Praktik Basic Routing
