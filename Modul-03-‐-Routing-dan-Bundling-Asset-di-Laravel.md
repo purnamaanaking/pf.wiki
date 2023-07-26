@@ -94,15 +94,16 @@ export default defineConfig({
 </html>
 ```
 * Jalankan Vite.
-   * Untuk mode `development` (jalankan ini saja jika sedang development):
+* Untuk mode `development` (jalankan ini saja jika sedang development):
 ```bash
-     npm run dev
+  npm run dev
 ```
-   * Atau untuk mode `production` (ketika akan deploy ke server):
+* Atau untuk mode `production` (ketika akan deploy ke server):
 ```bash
-     npm run build
+  npm run build
 ```
 * Pastikan `Vite Connected` melalui `Tab Console` seperti di bawah ini.
+
   <img width="542" alt="Screen Shot 2023-07-26 at 08 47 21" src="https://github.com/purnamaanaking/pf/assets/1115211/289f3d7c-0cc6-4242-8596-af6591fac25c">
 
 * Jika sudah berhasil maka ketika kita mengubah kode program pada file css, blade, ataupun javascript, maka browser akan melakukan `reload secara otomatis`.
