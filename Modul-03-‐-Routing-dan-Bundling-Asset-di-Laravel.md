@@ -1,8 +1,5 @@
 Pada praktikum kali ini kita akan mulai memasuki materi awal pada pembelajaran framework Laravel. Kita akan mulai belajar tentang Routing di Laravel dengan berbagai macam jenisnya. Kemudian kita akan belajar tentang bundling asset pada Laravel. Kegiatan ini dilakukan agar mahasiswa dapat menerapkan konsep routing dan manajemen asset pada framework Laravel.
 
-<img width="743" alt="Screen Shot 2023-07-26 at 08 31 00" src="https://github.com/purnamaanaking/pf/assets/1115211/c646ac28-0e1b-4d78-9f15-b0f30171a984">
-
-
 ## 1. Generate Laravel Project dan Laravel UI
 
 * Buat project laravel baru via composer
@@ -159,5 +156,7 @@ export default defineConfig({
 ### 4.12. Praktik View Route List
 
 ### 4.13. Praktik Route Caching
+
+<img width="743" alt="Screen Shot 2023-07-26 at 08 31 00" src="https://github.com/purnamaanaking/pf/assets/1115211/c646ac28-0e1b-4d78-9f15-b0f30171a984">
 
 ## 5. Tugas
