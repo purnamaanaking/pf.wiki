@@ -156,7 +156,3 @@ export default defineConfig({
 ### 4.12. Praktik View Route List
 
 ### 4.13. Praktik Route Caching
-
-<img width="743" alt="Screen Shot 2023-07-26 at 08 31 00" src="https://github.com/purnamaanaking/pf/assets/1115211/c646ac28-0e1b-4d78-9f15-b0f30171a984">
-
-## 5. Tugas
