@@ -40,6 +40,12 @@ Pada praktikum kali ini kita akan mulai memasuki materi awal pada pembelajaran f
 
 * Download dan install NodeJS terbaru via [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
 * Periksa hasil instalasi Anda. Ketik script ini di prompt perintah Anda:
+```bash
+  node -v
+```
+```bash
+  npm -v
+```
 * Install semua dependencies yang dibutuhkan untuk Bundling Asset dengan Vite, dengan mengetikkan perintah:
 * Terapkan fitur `Refreshing on Save` dengan memeriksa file konfigurasi file vite pada `vite.config.js` dan sesuaikan seperti gambar di bawah ini.
 * Terapkan fitur `Processing Static Assets With Vite` dengan buka file `/resources/js/app.js` lalu sesuaikan kode program seperti di bawah ini. Vite akan merujuk pada path direktori yang kita definiskan untuk mengambil aset gambar/image yang kita butuhkan nantinya.
