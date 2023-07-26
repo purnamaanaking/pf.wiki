@@ -222,3 +222,14 @@ export default defineConfig({
 ```
 
 ## 5. Tugas
+
+* Praktekkan seluruh poin praktikum yang ada di atas secara INDIVIDU.
+* Terapkan cloning website bootstrap yang telah dikerjakan pada modul 1 praktikum minggu sebelumnya ke dalam project laravel yang anda buat di praktikum ini. 
+   * Tambahkan Route dan file View baru agar halaman Bootstrap Clone ini bisa diakses dari browser.
+   * Jika ada kode css yang perlu ditambahkan, bisa ditambahkan pada file resources/sass/app.scss
+* Dokumentasikan hasil praktikum dan soal no.2 tersebut (screenshot kode program, output pada browser, penjelasan kode program yang ditulis) dalam bentuk Laporan Praktikum.
+* Upload manual project laravel hasil praktikum ke github (hapus folder node_modules & vendor).
+   * Buat repository public baru pada akun github anda.
+   * Klik link “Uploading an existing file” untuk meng-upload project laravel yang telah anda buat.
+* Cantumkan URL repository yang telah dibuat pada Laporan Praktikum.
+* Kumpulkan Laporan Praktikum (.pdf) yang telah dibuat di dalam praktikum + tugas praktikum (no. 2) via E-Learning paling lambat sebelum jadwal praktikum minggu depan.
