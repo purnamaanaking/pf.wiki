@@ -47,14 +47,64 @@ Pada praktikum kali ini kita akan mulai memasuki materi awal pada pembelajaran f
   npm -v
 ```
 * Install semua dependencies yang dibutuhkan untuk Bundling Asset dengan Vite, dengan mengetikkan perintah:
+```bash
+  npm install
+```
 * Terapkan fitur `Refreshing on Save` dengan memeriksa file konfigurasi file vite pada `vite.config.js` dan sesuaikan seperti gambar di bawah ini.
+```javascript
+import { defineConfig } from 'vite';
+import laravel from 'laravel-vite-plugin';
+
+export default defineConfig({
+    plugins: [
+        laravel({
+            input: [
+                'resources/sass/app.scss',
+                'resources/js/app.js',
+            ],
+            refresh: true,
+        }),
+    ],
+});
+```
 * Terapkan fitur `Processing Static Assets With Vite` dengan buka file `/resources/js/app.js` lalu sesuaikan kode program seperti di bawah ini. Vite akan merujuk pada path direktori yang kita definiskan untuk mengambil aset gambar/image yang kita butuhkan nantinya.
+```bash
+  import "./bootstrap";
+  import.meta.glob(["../images/**"]);
+```
 * Buat folder pada `/resources` dengan nama `images`. Letakkan aset gambar/image yang akan kita gunakan pada website kita pada folder tersebut.
 * Buka file `View` bernama `welcome.blade.php`. Hapus seluruh kode program yang ada. Kemudian, letakkan dan arahkan file css dan javascript yang telah didefinisikan di atas, pada file view (blade) menggunakan Blade Directive `@vite()`. Panggil asset gambar/image dengan pendekatan Vite seperti di bawah ini.
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    @vite('resources/sass/app.scss')
+</head>
+<body>
+    <div class="container m-5">
+        {{-- Contoh cara mereferensikan gambar di dalam file blade dengan menggunakan pendekatan Vite --}}
+        <img class="img-thumbnail" src="{{ Vite::asset('resources/images/main.svg') }}" alt="image">
+    </div>
+    @vite('resources/js/app.js')
+</body>
+</html>
+```
 * Jalankan Vite.
    * Untuk mode `development` (jalankan ini saja jika sedang development):
+```bash
+     npm run dev
+```
    * Atau untuk mode `production` (ketika akan deploy ke server):
+```bash
+     npm run build
+```
 * Pastikan `Vite Connected` melalui `Tab Console` seperti di bawah ini.
+  <img width="542" alt="Screen Shot 2023-07-26 at 08 47 21" src="https://github.com/purnamaanaking/pf/assets/1115211/289f3d7c-0cc6-4242-8596-af6591fac25c">
+
 * Jika sudah berhasil maka ketika kita mengubah kode program pada file css, blade, ataupun javascript, maka browser akan melakukan `reload secara otomatis`.
 
 
