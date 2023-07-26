@@ -170,13 +170,51 @@ Route::get('/routing', function() {
 ### 4.1. Praktik Basic Routing
 
 * Buka file `routes/web.php`, praktekkan `Basic Routing (No View, No Controller)` dengan menuliskan kode program seperti di bawah ini.
+```php
+Route::get('/basic_routing', function() {
+    return 'Hello World';
+});
+```
 * Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+```html
+<a href="{{ url('/basic_routing') }}" class="list-group-item list-group-item-action">
+    Basic Routing (No View, No Controller)
+</a>
+```
 
 ### 4.2. Praktik View Route
 
 * Buka file `routes/web.php`, praktekkan View Route dengan menuliskan kode program seperti di bawah ini.
+```php
+Route::view('/view_route', 'view_route');
+Route::view('/view_route', 'view_route', ['name' => 'Purnama']);
+```
 * Buat file View dengan nama `view_route.blade.php`, kemudian isikan dengan kode program seperti di bawah ini.
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>View Route</title>
+    @vite('resources/sass/app.scss')
+</head>
+<body>
+    <div class="container m-5">
+        <h1>This is from View Route</h1>
+        <p>Hello, My name is {{ $name }}</p>
+    </div>
+    @vite('resources/js/app.js')
+</body>
+</html>
+```
 * Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+```html
+<a href="{{ url('/view_route') }}" class="list-group-item list-group-item-action">
+    View Route
+</a>
+```
 
 ### 4.3. Praktik Controller Route
 
