@@ -131,9 +131,20 @@ export default defineConfig({
 
 ## 4. Praktik Laravel Routing
 
+* Buka file `routes/web.php`, buat sebuah Route dengan menuliskan kode program seperti di bawah ini.
+* Buat file View baru pada direktori `/resources/views/` dengan nama `routing.blade.php`.
+* Akses halaman ini dengan mengetikkan `localhost:8000/routing` pada browser.
+
 ### 4.1. Praktik Basic Routing
 
+* Buka file `routes/web.php`, praktekkan `Basic Routing (No View, No Controller)` dengan menuliskan kode program seperti di bawah ini.
+* Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+
 ### 4.2. Praktik View Route
+
+* Buka file `routes/web.php`, praktekkan View Route dengan menuliskan kode program seperti di bawah ini.
+* Buat file View dengan nama `view_route.blade.php`, kemudian isikan dengan kode program seperti di bawah ini.
+* Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
 
 ### 4.3. Praktik Controller Route
 
