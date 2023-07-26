@@ -181,14 +181,44 @@ export default defineConfig({
 
 ### 4.8. Praktik Named Route
 
+* Buka file `routes/web.php`, praktekkan Named Route dengan menuliskan kode program seperti di bawah ini.
+* Tambahkan function bernama `profile` pada class RouteController.
+* Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+
 ### 4.9. Praktik Route Priority
+
+* Buka file `routes/web.php`, praktekkan Route Priority dengan menuliskan kode program seperti di bawah ini.
+* Comment Route yang pertama di atas, seperti kode program di bawah ini.
+* Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+* Test pada browser dengan mengetikkan `localhost:8000/route_priority/user`. Analisa prioritas route yang terjadi sebelum dan sesudah comment Route yang pertama di atas!
 
 ### 4.10. Praktik Fallback Routes
 
+* Buka file `routes/web.php`, praktekkan Fallback Routes dengan menuliskan kode program seperti di bawah ini.
+* Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+
 ### 4.11. Praktik Route Groups (Route Prefixes & Route Name Prefixes)
+
+* Buka file `routes/web.php`, praktekkan Route Groups (Route Prefixes & Route Name Prefixes) dengan menuliskan kode program seperti di bawah ini.
+* Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
 
 ### 4.12. Praktik View Route List
 
+* Ketikkan pada cmd / terminal script artisan berikut ini: 
+```bash
+  php artisan route:list
+```
+
 ### 4.13. Praktik Route Caching
+
+* Ketikkan pada cmd / terminal script artisan berikut ini untuk menerapkan Route Caching: 
+```bash
+  php artisan route:cache
+```
+
+* Ketikkan pada cmd / terminal script artisan berikut ini untuk menghapus Route Cache:
+```bash
+  php artisan route:clear
+```
 
 ## 5. Tugas
