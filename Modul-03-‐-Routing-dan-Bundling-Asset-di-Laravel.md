@@ -135,7 +135,36 @@ export default defineConfig({
 ## 4. Praktik Laravel Routing
 
 * Buka file `routes/web.php`, buat sebuah Route dengan menuliskan kode program seperti di bawah ini.
+```php
+Route::get('/routing', function() {
+    return view('routing');
+});
+```
 * Buat file View baru pada direktori `/resources/views/` dengan nama `routing.blade.php`.
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Belajar Laravel Routing</title>
+    @vite('resources/sass/app.scss')
+</head>
+<body>
+    <div class="container m-5">
+        <h1>Belajar Laravel Routing</h1>
+
+        <div class="list-group list-group-numbered mt-4">
+            {{-- Kode anda selanjutnya letakkan di sini --}}
+        </div>
+
+        {{-- Khusus kode program untuk Route Groups di sini --}}
+    </div>
+    @vite('resources/js/app.js')
+</body>
+</html>
+```
 * Akses halaman ini dengan mengetikkan `localhost:8000/routing` pada browser.
 
 ### 4.1. Praktik Basic Routing
