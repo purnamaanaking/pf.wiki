@@ -223,54 +223,193 @@ Route::view('/view_route', 'view_route', ['name' => 'Purnama']);
   php artisan make:controller RouteController
 ```
 * Tambahkan function bernama `index` pada class `RouteController` tersebut.
+```php
+public function index() {
+    return "This is from Controller";
+}
+```
 * Buka file `routes/web.php`, praktekkan Controller Route dengan menuliskan kode program seperti di bawah ini.
+```php
+Route::get('/controller_route', [RouteController::class, 'index']);
+```
 * Pada file `routes/web.php`, lihat bagian atas file tersebut, pastikan `RouteController` ter-import seperti kode program di bawah ini.
-* Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+```php
+<?php
 
+use App\Http\Controllers\RouteController;
+use Illuminate\Support\Facades\Route;
+```
+* Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+```html
+<a href="{{ url('/controller_route') }}" class="list-group-item list-group-item-action">
+    Controller Route
+</a>
+```
 
 ### 4.4. Praktik Redirect Route
 
 * Buka file `routes/web.php`, praktekkan Redirect Route dengan menuliskan kode program seperti di bawah ini.
+```php
+Route::redirect('/', '/routing');
+```
 * Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+```html
+<a href="{{ url('/') }}" class="list-group-item list-group-item-action">
+    Redirect Route
+</a>
+```
 
 ### 4.5. Praktik Route Parameter (Required Parameter)
 
 * Buka file `routes/web.php`, praktekkan Route Parameter (Required Parameter) dengan menuliskan kode program seperti di bawah ini.
+```php
+Route::get('/user/{id}', function($id) {
+    return "User Id: ".$id;
+});
+Route::get('/posts/{post}/comments/{comment}', function($postId, $commentId) {
+    return "Post Id: ".$postId.", Comment Id: ".$commentId;
+});
+```
 * Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+```html
+<a href="{{ url('/user/12345') }}" class="list-group-item list-group-item-action">
+    Route Parameter (Required Parameter) - 1
+</a>
+<a href="{{ url('/posts/01/comments/20') }}" class="list-group-item list-group-item-action">
+    Route Parameter (Required Parameter) - 2
+</a>
+```
 
 ### 4.6. Praktik Route Parameter (Optional Parameter)
 
 * Buka file `routes/web.php`, praktekkan Route Parameter (Optional Parameter) dengan menuliskan kode program seperti di bawah ini.
+```php
+Route::get('username/{name?}', function($name = null) {
+    return 'Username: '.$name;
+});
+```
 * Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+```html
+<a href="{{ url('/username') }}" class="list-group-item list-group-item-action">
+    Route Parameter (Optional Parameter)
+</a>
+```
 
 ### 4.7. Praktik Route With Regular Expression Constraints
 
 * Buka file `routes/web.php`, praktekkan Route With Regular Expression Constraints dengan menuliskan kode program seperti di bawah ini.
+```php
+Route::get('/title/{title}', function($title) {
+    return "Title: ".$title;
+})->where('title', '[A-Za-z]+');
+```
 * Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+```html
+<a href="{{ url('/title/this-is-my-title') }}" class="list-group-item list-group-item-action">
+    Route With Regular Expression Constraints
+</a>
+```
 * Jika anda test di browser akan muncul halaman warning `404 Not Found`. Analisa dan jelaskan kenapa terjadi demikian!
 
 ### 4.8. Praktik Named Route
 
 * Buka file `routes/web.php`, praktekkan Named Route dengan menuliskan kode program seperti di bawah ini.
+```php
+Route::get('/profile/{profileId}', [RouteController::class, 'profile'])->name('profileRouteName');
+```
 * Tambahkan function bernama `profile` pada class RouteController.
+```php
+public function profile($profileId) {
+    return "This is Profile from Controller, profile id: ".$profileId;
+}
+```
 * Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+```html
+<a href="{{ route('profileRouteName', ['profileId' => '123']) }}" class="list-group-item list-group-item-action">
+    Named Route
+</a>
+```
 
 ### 4.9. Praktik Route Priority
 
 * Buka file `routes/web.php`, praktekkan Route Priority dengan menuliskan kode program seperti di bawah ini.
+```php
+Route::get('/route_priority/{rpId}', function($rpId) {
+    return "This is Route One";
+});
+Route::get('/route_priority/user', function() {
+    return "This is Route 1";
+});
+Route::get('/route_priority/user', function() {
+    return "This is Route 2";
+});
+```
 * Comment Route yang pertama di atas, seperti kode program di bawah ini.
+```php
+// Route::get('/route_priority/{rpId}', function($rpId) {
+//     return "This is Route One";
+// });
+Route::get('/route_priority/user', function() {
+    return "This is Route 1";
+});
+Route::get('/route_priority/user', function() {
+    return "This is Route 2";
+});
+```
 * Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+```html
+<a href="{{ url('/route_priority/user') }}" class="list-group-item list-group-item-action">
+    Route Priority
+</a>
+```
 * Test pada browser dengan mengetikkan `localhost:8000/route_priority/user`. Analisa prioritas route yang terjadi sebelum dan sesudah comment Route yang pertama di atas!
 
 ### 4.10. Praktik Fallback Routes
 
 * Buka file `routes/web.php`, praktekkan Fallback Routes dengan menuliskan kode program seperti di bawah ini.
+```php
+Route::fallback(function() {
+    return 'This is Fallback Route';
+});
+```
 * Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+```html
+<a href="{{ url('/asdqwezxc') }}" class="list-group-item list-group-item-action">
+    Fallback Routes
+</a>
+```
 
 ### 4.11. Praktik Route Groups (Route Prefixes & Route Name Prefixes)
 
 * Buka file `routes/web.php`, praktekkan Route Groups (Route Prefixes & Route Name Prefixes) dengan menuliskan kode program seperti di bawah ini.
+```php
+Route::prefix('admin')->name('admin.')->group(function() {
+    Route::get('/dashboard', function() {
+        return "This is admin dashboard";
+    })->name('dashboard');
+    Route::get('/users', function() {
+        return "This is user data on admin page";
+    })->name('users');
+    Route::get('/items', function() {
+        return "This is item data on admin page";
+    })->name('items');
+});
+```
 * Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+```html
+<h6 class="mt-4">Route Groups (Route Prefixes & Route Name Prefixes)</h6>
+<div class="list-group list-group-numbered mt-4">
+    <a href="{{ route('admin.dashboard') }}" class="list-group-item list-group-item-action">
+        Admin Dashboard
+    </a>
+    <a href="{{ route('admin.users') }}" class="list-group-item list-group-item-action">
+        Admin Users
+    </a>
+    <a href="{{ route('admin.items') }}" class="list-group-item list-group-item-action">
+        Admin Items
+    </a>
+</div>
+```
 
 ### 4.12. Praktik View Route List
 
