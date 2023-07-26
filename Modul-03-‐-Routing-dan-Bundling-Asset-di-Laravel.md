@@ -148,13 +148,36 @@ export default defineConfig({
 
 ### 4.3. Praktik Controller Route
 
+* Generate file controller dengan nama `RouteController` menggunakan bantuan script artisan sebagai berikut: 
+```bash
+  php artisan make:controller RouteController
+```
+* Tambahkan function bernama `index` pada class `RouteController` tersebut.
+* Buka file `routes/web.php`, praktekkan Controller Route dengan menuliskan kode program seperti di bawah ini.
+* Pada file `routes/web.php`, lihat bagian atas file tersebut, pastikan `RouteController` ter-import seperti kode program di bawah ini.
+* Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+
+
 ### 4.4. Praktik Redirect Route
+
+* Buka file `routes/web.php`, praktekkan Redirect Route dengan menuliskan kode program seperti di bawah ini.
+* Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
 
 ### 4.5. Praktik Route Parameter (Required Parameter)
 
+* Buka file `routes/web.php`, praktekkan Route Parameter (Required Parameter) dengan menuliskan kode program seperti di bawah ini.
+* Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+
 ### 4.6. Praktik Route Parameter (Optional Parameter)
 
+* Buka file `routes/web.php`, praktekkan Route Parameter (Optional Parameter) dengan menuliskan kode program seperti di bawah ini.
+* Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+
 ### 4.7. Praktik Route With Regular Expression Constraints
+
+* Buka file `routes/web.php`, praktekkan Route With Regular Expression Constraints dengan menuliskan kode program seperti di bawah ini.
+* Buka file view `routing.blade.php` lalu tambahkan kode program sebagai berikut:
+* Jika anda test di browser akan muncul halaman warning `404 Not Found`. Analisa dan jelaskan kenapa terjadi demikian!
 
 ### 4.8. Praktik Named Route
 
